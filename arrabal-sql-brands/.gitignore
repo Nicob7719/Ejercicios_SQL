@@ -1,0 +1,14 @@
+data/*
+!data/README.md
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.db
+*.db-wal
+*.csv
+*.xlsx
+*.zip
+__pycache__/
+.venv/
+.env
+.DS_Store
