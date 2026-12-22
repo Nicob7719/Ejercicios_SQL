@@ -12,8 +12,8 @@ Aprender SQL sobre un extracto histórico de actividad de dos marcas del sector 
 
 ## Preparación
 1. Descarga el repositorio en GitHub: Code > Download ZIP (o git clone URL_DEL_REPO).
-2. Descomprime por separado el ZIP de datos facilitado por el docente; guarda el fichero **dps_2022_21_brandid_2300_301_for_candidates.parquet** dentro de data/.
-3. Abre DBeaver, Database > New Database Connection, elige DuckDB. Introduce una ruta local persistente como **C:/bootcamp/arrabal-sql-brands/brands.duckdb**. Test Connection, Download (driver JDBC si lo pide), Finish.
+2. Descomprime por separado el ZIP de datos facilitado por el docente; guarda el fichero **daily_data.parquet** dentro de data/.
+3. Abre DBeaver, Database > New Database Connection, elige DuckDB. Introduce una ruta local persistente como **tu_ruta_de_repositorio_local/brands.duckdb**. Test Connection, Download (driver JDBC si lo pide), Finish.
 4. Abre **00_carga/01_importar.sql** en SQL Editor asociado a la conexión DuckDB. Sustituye ambas rutas de ejemplo por la ruta absoluta de tu Parquet. Ejecuta las dos sentencias por separado.
 5. Ejecuta 02_validar.sql, 03_modelo.sql, 04_validar_modelo.sql en ese orden. Refresca el navegador de tablas (F5). Si usas modo de commit manual, confirma la transacción.
 6. Abre el README de cada práctica y copia o abre su ejercicios.sql. Ejecuta consultas individuales. Guarda solo las consultas y conclusiones agregadas, nunca filas de cuentas o bases de datos.
